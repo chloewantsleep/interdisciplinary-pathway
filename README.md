@@ -1,6 +1,6 @@
 # Interdisciplinary Pathway
 
-Nov 24, 2026 · Chloe Ni · [English 298AI: Humanities AI Lab](https://english.fas.harvard.edu/english-298ai-humanities-ai-lab)
+02 Vibe Coding Project · Chloe Ni · [English 298AI: Humanities AI Lab](https://english.fas.harvard.edu/english-298ai-humanities-ai-lab)
 
 **Live:** https://interdisciplinary-pathway.vercel.app
 
